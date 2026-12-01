@@ -1,0 +1,12 @@
+[package]
+name = "heapscope"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# MVP: no external dependencies; std-only for portability in restricted environments.
+# Future: serde_json, clap, inferno, addr2line/gimli.
+
+[profile.release]
+lto = true
+codegen-units = 1

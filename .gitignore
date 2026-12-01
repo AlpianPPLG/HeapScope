@@ -1,0 +1,32 @@
+# build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.out
+/test_allocator
+
+# examples
+examples/workload_small
+examples/workload_fragment
+examples/workload_leak
+
+# profiler
+profiler/target/
+__pycache__/
+*.pyc
+
+
+# traces/reports
+*.trace.jsonl
+*.jsonl
+*.maps
+heapscope-report/
+bench/
+diff-report/
+
+# editor/os
+.DS_Store
+.vscode/
+.idea/
+*.swp

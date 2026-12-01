@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+if command -v cargo >/dev/null 2>&1 && [ -f "$ROOT/profiler/Cargo.toml" ]; then
+  exec cargo run --quiet --manifest-path "$ROOT/profiler/Cargo.toml" -- "$@"
+fi
+exec python3 "$ROOT/profiler_py/cli.py" "$@"
